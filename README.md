@@ -2,6 +2,13 @@
 
 # ⬡ OSIRIS
 
+> **Fork note — Monolith theme.** This fork restyles the default theme into a
+> monochrome operational look: graphite backgrounds, off-white accent, one signal
+> blue, hairline borders, square corners and no coloured glow. The Ghost theme is
+> unchanged. Features and data sources are the same as upstream
+> ([simplifaisoul/osiris](https://github.com/simplifaisoul/osiris), MIT).
+
+
 ### Open Source Intelligence & Reconnaissance Integrated System
 
 [![Live Demo](https://img.shields.io/badge/osirisai.live-00E5FF?style=for-the-badge&logo=vercel&logoColor=white)](https://osirislive.app)
