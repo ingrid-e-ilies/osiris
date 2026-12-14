@@ -1,38 +1,38 @@
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
 @import "tailwindcss";
 
 /* ═══════════════════════════════════════════════════════════════
    OSIRIS — Global Intelligence Platform Design System
-   Egyptian Mythology × Dark Ops × Glassmorphism
+   Monolith — monochrome operational UI: graphite, white, one signal blue
    ═══════════════════════════════════════════════════════════════ */
 
 :root {
-  --gold-rgb: 212, 175, 55;
-  --cyan-rgb: 0, 229, 255;
+  --gold-rgb: 245, 248, 250;
+  --cyan-rgb: 76, 144, 240;
   /* ── Core Palette ── */
-  --bg-void: #04040A;
-  --bg-primary: #06060C;
-  --bg-secondary: #0C0E1A;
-  --bg-tertiary: #121628;
-  --bg-panel: rgba(8, 10, 20, 0.88);
-  --bg-panel-solid: #0C0E1A;
+  --bg-void: #050607;
+  --bg-primary: #0A0C0F;
+  --bg-secondary: #111418;
+  --bg-tertiary: #1C2127;
+  --bg-panel: rgba(10, 12, 15, 0.94);
+  --bg-panel-solid: #111418;
 
-  /* ── Gold Accent (Eye of Horus) ── */
-  --gold-primary: #D4AF37;
-  --gold-light: #F0D060;
-  --gold-dim: #8B7325;
-  --gold-glow: rgba(var(--gold-rgb), 0.3);
+  /* ── Primary accent (kept as --gold-* for compatibility): off-white ── */
+  --gold-primary: #F5F8FA;
+  --gold-light: #FFFFFF;
+  --gold-dim: #738091;
+  --gold-glow: rgba(var(--gold-rgb), 0);
 
-  /* ── Cyan Intel Stream ── */
-  --cyan-primary: #00E5FF;
-  --cyan-dim: #006B7A;
-  --cyan-glow: rgba(var(--cyan-rgb), 0.15);
+  /* ── Signal blue (kept as --cyan-*) ── */
+  --cyan-primary: #4C90F0;
+  --cyan-dim: #215DB0;
+  --cyan-glow: rgba(var(--cyan-rgb), 0);
 
   /* ── Alert Colors ── */
-  --alert-red: #FF3D3D;
-  --alert-orange: #FF9500;
-  --alert-green: #00E676;
-  --alert-blue: #448AFF;
+  --alert-red: #E76A6E;
+  --alert-orange: #EC9A3C;
+  --alert-green: #32A467;
+  --alert-blue: #4C90F0;
 
   /* ── Accent Colors (layer-specific) ── */
   --accent-weather: #E040FB;
@@ -59,28 +59,28 @@
   --map-net-intel: #000000;
 
   /* ── Borders ── */
-  --border-primary: rgba(var(--gold-rgb), 0.15);
-  --border-secondary: rgba(var(--gold-rgb), 0.08);
-  --border-active: rgba(var(--gold-rgb), 0.4);
+  --border-primary: rgba(var(--gold-rgb), 0.12);
+  --border-secondary: rgba(var(--gold-rgb), 0.06);
+  --border-active: rgba(var(--gold-rgb), 0.55);
   --border-cyan: rgba(var(--cyan-rgb), 0.2);
 
   /* ── Text ── */
-  --text-primary: #E8E6E0;
-  --text-secondary: #9B978E;
-  --text-muted: #5C5A54;
-  --text-heading: #F5F0E0;
-  --text-gold: #D4AF37;
-  --text-cyan: #00E5FF;
+  --text-primary: #E5E8EB;
+  --text-secondary: #A7B1BE;
+  --text-muted: #5F6B7C;
+  --text-heading: #FFFFFF;
+  --text-gold: #F5F8FA;
+  --text-cyan: #4C90F0;
 
   /* ── Scrollbar ── */
   --scrollbar-thumb: rgba(var(--gold-rgb), 0.2);
   --scrollbar-thumb-hover: rgba(var(--gold-rgb), 0.4);
 
   /* ── Hover ── */
-  --hover-accent: rgba(var(--gold-rgb), 0.08);
+  --hover-accent: rgba(var(--gold-rgb), 0.06);
 
   /* ── Fonts ── */
-  --font-hud: 'JetBrains Mono', 'Courier New', monospace;
+  --font-hud: 'IBM Plex Mono', 'JetBrains Mono', 'Courier New', monospace;
   --font-body: 'Inter', -apple-system, sans-serif;
 
   /* ── Spacing (responsive) ── */
@@ -189,7 +189,7 @@ html:has(.docs-root) body {
 .docs-code { color: #C9D1D9; }
 .docs-code .tok-key { color: var(--gold-primary); }
 .docs-code .tok-str { color: #A5D6A7; }
-.docs-code .tok-num { color: #F0D060; }
+.docs-code .tok-num { color: #FFFFFF; }
 .docs-code .tok-lit { color: #B388FF; }
 .docs-code .tok-kw  { color: #FF7B9C; }
 .docs-code .tok-fn  { color: var(--cyan-primary); }
@@ -383,7 +383,7 @@ html:has(.docs-root) body {
 .osp-rows > div { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 5px 0; border-bottom: 1px solid var(--osp-line); }
 .osp-rows dt { flex: none; color: var(--osp-dim); }
 .osp-rows dd { min-width: 0; margin: 0; text-align: right; color: #E8E6E0; overflow-wrap: anywhere; }
-.osp-rows dd.osp-key { font-weight: 600; color: #F5F0E0; }
+.osp-rows dd.osp-key { font-weight: 600; color: #FFFFFF; }
 .osp-rows dd em { font-style: normal; font-weight: 400; color: var(--osp-dim); }
 .osp-rows dd.osp-code { word-break: break-all; }
 .osp-rows .osp-wide { display: block; }
@@ -393,7 +393,7 @@ html:has(.docs-root) body {
 .osp-figs > div { min-width: 0; padding: 7px 8px 8px 10px; border-left: 1px solid var(--osp-line); }
 .osp-figs > div:first-child { padding-left: 0; border-left: 0; }
 .osp-figs dt { font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--osp-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.osp-figs dd { margin: 4px 0 0; line-height: 1.15; color: #F5F0E0; }
+.osp-figs dd { margin: 4px 0 0; line-height: 1.15; color: #FFFFFF; }
 .osp-figs dd b { font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
 .osp-figs dd small { margin-left: 4px; font-size: 10px; color: #9B978E; }
 .osp-figs dd.osp-hint { margin-top: 3px; font-size: 10px; color: var(--osp-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -595,7 +595,7 @@ html:has(.docs-root) body {
 /* ── Risk Badges ── */
 .risk-critical { color: #FF3D3D; text-shadow: 0 0 8px rgba(255, 61, 61, 0.5); }
 .risk-high { color: #FF9500; text-shadow: 0 0 8px rgba(255, 149, 0, 0.3); }
-.risk-medium { color: #D4AF37; }
+.risk-medium { color: #F5F8FA; }
 .risk-low { color: #00E676; }
 
 /* ── CRT Scanlines ── */
@@ -1751,7 +1751,7 @@ html:has(.docs-root) body {
 }
 .gotham-tag--critical { background: rgba(255,61,61,0.12); color: #FF3D3D; border-color: rgba(255,61,61,0.3); }
 .gotham-tag--high { background: rgba(255,149,0,0.12); color: #FF9500; border-color: rgba(255,149,0,0.3); }
-.gotham-tag--medium { background: rgba(var(--gold-rgb),0.12); color: #D4AF37; border-color: rgba(var(--gold-rgb),0.3); }
+.gotham-tag--medium { background: rgba(var(--gold-rgb),0.12); color: #F5F8FA; border-color: rgba(var(--gold-rgb),0.3); }
 .gotham-tag--low { background: rgba(0,230,118,0.12); color: #00E676; border-color: rgba(0,230,118,0.3); }
 .gotham-tag--info { background: rgba(var(--cyan-rgb),0.08); color: var(--cyan-primary); border-color: rgba(var(--cyan-rgb),0.2); }
 .gotham-tag--classified { background: rgba(var(--gold-rgb),0.08); color: var(--gold-primary); border-color: rgba(var(--gold-rgb),0.25); letter-spacing: 0.2em; }
@@ -2626,12 +2626,12 @@ input[type="range"]::-webkit-slider-thumb {
   border-radius: 50%;
   background: var(--gold-primary);
   cursor: pointer;
-  box-shadow: 0 0 8px rgba(212,175,55,0.4);
+  box-shadow: 0 0 8px rgba(245, 248, 250,0.4);
   border: 2px solid rgba(0,0,0,0.3);
   transition: box-shadow 0.15s;
 }
 input[type="range"]::-webkit-slider-thumb:hover {
-  box-shadow: 0 0 14px rgba(212,175,55,0.6);
+  box-shadow: 0 0 14px rgba(245, 248, 250,0.6);
 }
 input[type="range"]::-moz-range-thumb {
   width: 14px;
@@ -2639,7 +2639,7 @@ input[type="range"]::-moz-range-thumb {
   border-radius: 50%;
   background: var(--gold-primary);
   cursor: pointer;
-  box-shadow: 0 0 8px rgba(212,175,55,0.4);
+  box-shadow: 0 0 8px rgba(245, 248, 250,0.4);
   border: 2px solid rgba(0,0,0,0.3);
 }
 
@@ -2884,4 +2884,56 @@ path.oi-graph-in { animation: oi-edge-in 0.9s ease-out both; }
   .vision-sweep, .vision-sweep-loop, .vision-acquire { display: none; }
   .vision-lock, .vision-flash, .vision-chip, .vision-grow, .vision-rise { animation: none; }
   .vision-region { transition: none; }
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   MONOLITH — flat operational finish for the default theme
+   Square corners, hairline borders, no coloured glow. Dots and
+   avatars (rounded-full) keep their shape. Ghost theme is untouched.
+   ═══════════════════════════════════════════════════════════════ */
+body:not(.theme-ghost) {
+  --monolith-radius: 2px;
+  --monolith-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+  letter-spacing: -0.005em;
+}
+
+body:not(.theme-ghost) .glass-panel,
+body:not(.theme-ghost) .glass-panel-sm {
+  border-radius: var(--monolith-radius);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: var(--monolith-shadow);
+}
+body:not(.theme-ghost) .glass-panel:hover { border-color: rgba(var(--gold-rgb), 0.2); }
+
+body:not(.theme-ghost) .osiris-glow,
+body:not(.theme-ghost) .osiris-glow-cyan { box-shadow: var(--monolith-shadow); }
+body:not(.theme-ghost) .animate-glow-pulse { animation: none; box-shadow: none; }
+
+body:not(.theme-ghost) :where(.rounded-sm, .rounded, .rounded-md, .rounded-lg,
+  .rounded-xl, .rounded-2xl, .rounded-3xl, [class*="rounded-["]) {
+  border-radius: var(--monolith-radius) !important;
+}
+
+/* Kill decorative text glows; keep hierarchy through weight and tracking. */
+body:not(.theme-ghost) :where(h1, h2, h3, .hud-text, .hud-value) { text-shadow: none !important; }
+body:not(.theme-ghost) .hud-text { letter-spacing: 0.12em; font-weight: 500; }
+body:not(.theme-ghost) .hud-label { color: var(--text-secondary); letter-spacing: 0.16em; }
+body:not(.theme-ghost) .hud-value { color: var(--text-heading); font-weight: 500; }
+
+/* Inputs and buttons: crisp focus ring in signal blue. */
+body:not(.theme-ghost) :where(button, input, select, textarea, [role="button"]):focus-visible {
+  outline: 1px solid var(--cyan-primary);
+  outline-offset: 1px;
+}
+body:not(.theme-ghost) ::selection { background: rgba(var(--cyan-rgb), 0.35); color: #fff; }
+
+.styled-scrollbar::-webkit-scrollbar-thumb { border-radius: 0; }
+
+/* Neutralise legacy coloured halo utilities (e.g. drop-shadow-[0_0_8px_…]). */
+body:not(.theme-ghost) [class*="drop-shadow-[0_0"],
+body:not(.theme-ghost) [class*="shadow-[0_0"] {
+  filter: none !important;
+  --tw-drop-shadow: none !important;
+  --tw-shadow: 0 0 #0000 !important;
 }
